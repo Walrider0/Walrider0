@@ -52,6 +52,10 @@ Your typical beginner Programmer. <br><br>Currently studying in college.<br><br>
 - Intellij Idea
 - PyCharm
 - Arduino IDE
+- Obsidian
+- XAMPP
+- DataGrip
+- Unity Hub
 
 #### Tried once / might try : 
 
